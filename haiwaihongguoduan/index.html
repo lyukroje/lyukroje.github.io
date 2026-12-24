@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海外红果短剧_海外短剧出海平台_海外红果短剧App</title>
+<meta name="description" content="海外红果短剧专注海外短剧内容与本地化运营，提供海外红果短剧App、片单精选、创作者合作与多语种发行服务，助力短剧出海。" />
+<meta name="keywords" content="海外红果短剧,海外短剧,短剧出海,短剧平台,海外红果短剧App">
+<link rel="canonical" href="https://www.haiwai-hongguo.example/">
+<meta property="og:title" content="海外红果短剧_海外短剧出海平台_海外红果短剧App">
+<meta property="og:description" content="海外红果短剧专注海外短剧内容与本地化运营，提供App、片单精选、创作者合作与多语种发行服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "海外红果短剧",
+  "alternateName": "海外红果短剧 App",
+  "url": "https://www.haiwai-hongguo.example/",
+  "logo": "https://www.haiwai-hongguo.example/logo.png",
+  "description": "海外红果短剧是面向海外市场的短剧内容发行与本地化运营平台，提供海外红果短剧App、片单精选、创作者合作与多语种发行服务。",
+  "sameAs": ["https://www.haiwai-hongguo.example/about"],
+  "foundingDate": "2021"
+}
+</script>
+<style>
+  :root{
+    --brand:#E4573C;
+    --brand-dark:#B93A24;
+    --brand-soft:#FDEDE7;
+    --ink:#1E2340;
+    --ink-2:#4A5170;
+    --line:#E2E6F0;
+    --bg:#F6F8FC;
+    --card:#FFFFFF;
+    --accent:#2F7D6B;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(30,35,64,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 1.15rem}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* Header */
+  header.site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+    color:var(--brand-dark);
+  }
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),#F58A5E);
+    display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  }
+  nav.main-nav ul{
+    list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+  }
+  nav.main-nav a{
+    display:block;padding:.45rem .8rem;border-radius:9px;
+    font-size:.95rem;color:var(--ink-2);font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{
+    background:var(--brand-soft);color:var(--brand-dark);
+  }
+  .nav-toggle{
+    display:none;width:42px;height:42px;border:1px solid var(--line);
+    background:#fff;border-radius:10px;cursor:pointer;
+    flex-direction:column;justify-content:center;align-items:center;gap:5px;
+  }
+  .nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(1000px 420px at 85% -10%, rgba(228,87,60,.16), transparent 60%),
+      radial-gradient(700px 380px at 10% 110%, rgba(47,125,107,.14), transparent 60%),
+      linear-gradient(180deg,#FFFFFF, #F4F7FD);
+    border-bottom:1px solid var(--line);
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+    padding:3.4rem 0 3.2rem;
+  }
+  .hero h1{
+    font-size:clamp(1.8rem,3.4vw,2.7rem);
+    line-height:1.28;margin:.2rem 0 1rem;letter-spacing:.5px;
+  }
+  .hero h1 em{font-style:normal;color:var(--brand)}
+  .badge{
+    display:inline-flex;align-items:center;gap:.4rem;
+    background:var(--brand-soft);color:var(--brand-dark);
+    font-size:.82rem;font-weight:600;padding:.3rem .75rem;border-radius:999px;
+  }
+  .hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem;max-width:36em}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.75rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.72rem 1.35rem;border-radius:11px;font-weight:600;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(228,87,60,.3)}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-dark)}
+  .hero-visual{
+    position:relative;border-radius:20px;overflow:hidden;
+    box-shadow:0 18px 50px rgba(30,35,64,.16);
+    background:#0F1530;
+  }
+  .hero-visual img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .hero-visual .tagline{
+    position:absolute;left:1rem;bottom:1rem;right:1rem;
+    background:rgba(15,21,48,.72);color:#fff;border-radius:12px;
+    padding:.65rem .9rem;font-size:.86rem;backdrop-filter:blur(6px);
+  }
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    border-top:1px solid var(--line);padding:1.4rem 0 0;
+  }
+  .stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+  .stat span{font-size:.84rem;color:var(--ink-2)}
+
+  /* Sections */
+  section{padding:3.1rem 0}
+  section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:52em;margin-bottom:1.7rem}
+  .sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.2rem 0 .5rem;line-height:1.35}
+  .sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+  .kicker{
+    font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);
+    text-transform:uppercase;
+  }
+
+  /* Feature cards */
+  .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#D6DDEE}
+  .card h3{font-size:1.06rem;margin:.6rem 0 .5rem}
+  .card p{margin:0;color:var(--ink-2);font-size:.92rem}
+  .card .ico{
+    width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:1.05rem;
+  }
+
+  /* Filter + list */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.3rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .chip:hover,.chip:focus-visible{border-color:var(--brand);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+  .search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+  .search-box input{
+    width:min(260px,60vw);padding:.5rem .85rem;border-radius:10px;
+    border:1px solid var(--line);font-size:.92rem;color:var(--ink);background:#fff;
+  }
+  .search-box input:focus{outline:2px solid rgba(228,87,60,.4);outline-offset:1px;border-color:var(--brand)}
+  .drama-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .drama{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+  }
+  .drama:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .drama img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .drama-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .drama h3{margin:0;font-size:1.02rem}
+  .drama p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+  .drama-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--ink-2)}
+  .cat{
+    background:#EEF3FF;color:#3D57A5;padding:.15rem .55rem;border-radius:6px;font-weight:600;font-size:.78rem;
+  }
+  .like-btn,.save-btn{
+    border:1px solid var(--line);background:#fff;border-radius:9px;
+    padding:.3rem .6rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+    color:var(--ink-2);transition:all .18s;
+  }
+  .like-btn:hover,.save-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .like-btn[data-liked="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+  .save-btn[data-saved="true"]{background:#E9F6F1;border-color:var(--accent);color:var(--accent);font-weight:600}
+  .empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+  .empty-tip.show{display:block}
+
+  /* Steps / process */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+    position:relative;transition:transform .2s,box-shadow .2s;
+  }
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .step::before{
+    counter-increment:step;content:counter(step);
+    position:absolute;top:-14px;left:1.2rem;
+    width:28px;height:28px;border-radius:8px;background:var(--brand);color:#fff;
+    display:grid;place-items:center;font-size:.86rem;font-weight:700;
+  }
+  .step h3{margin:.7rem 0 .45rem;font-size:1rem}
+  .step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+  /* Faq */
+  .faq-list{display:grid;gap:.7rem;max-width:56em}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover,.faq-q:focus-visible{color:var(--brand-dark)}
+  .faq-q .sign{color:var(--brand);font-size:1.2rem;transition:transform .2s;flex:0 0 auto}
+  .faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+  .faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+  .faq-item.open .faq-a{max-height:340px}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(135deg,#1E2340,#2E3560);
+    color:#fff;border-radius:20px;padding:2.4rem 2rem;
+    display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.3vw,1.8rem)}
+  .cta p{margin:0;color:#C9CFE6;font-size:.96rem}
+  .cta .btn{background:#fff;color:var(--ink);}
+  .cta .btn:hover{background:var(--brand);color:#fff}
+  .cta-actions{display:flex;flex-direction:column;gap:.7rem}
+
+  /* Footer */
+  footer.site-footer{background:#161B33;color:#B9C0DA;padding:2.6rem 0 1.4rem;font-size:.9rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+  footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+  footer a:hover,footer a:focus-visible{color:#fff;text-decoration:underline}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8C93B5;
+  }
+
+  /* Toast + back to top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:rgba(30,35,64,.95);color:#fff;padding:.65rem 1.15rem;border-radius:10px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:12px;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 20px rgba(228,87,60,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-dark)}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 2.4rem}
+    .feature-grid,.drama-grid{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr);gap:1.6rem 1.2rem}
+    .cta{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:flex}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .28s ease;
+      box-shadow:0 12px 24px rgba(30,35,64,.08);
+    }
+    nav.main-nav.open{max-height:420px}
+    nav.main-nav ul{flex-direction:column;gap:0;padding:.5rem .9rem 1rem}
+    nav.main-nav a{padding:.7rem .6rem;border-radius:8px;font-size:1rem}
+    .header-inner{position:relative}
+    .stats{grid-template-columns:repeat(2,1fr);gap:1rem .6rem}
+    .feature-grid,.drama-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .search-box{margin-left:0;width:100%}
+    .search-box input{width:100%}
+    section{padding:2.3rem 0}
+    .cta{padding:1.8rem 1.3rem}
+    .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海外红果短剧 首页">
+      <span class="logo-mark" aria-hidden="true">红</span>
+      <span>海外红果短剧</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#platform">平台定位</a></li>
+        <li><a href="#titles">片单精选</a></li>
+        <li><a href="#global">出海流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">商务合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">海外短剧 · 多语种发行</span>
+        <h1 id="heroTitle">海外红果短剧：让<em>好故事</em>跨越语种与市场</h1>
+        <p class="lead">
+          海外红果短剧是一套面向海外观众的短剧内容与本地化运营体系，覆盖英语、西班牙语、阿拉伯语、泰语等十余个语种市场。我们以短平快的叙事节奏、清晰的品类标签与稳定的更新机制，帮助片方完成从上线、分发到数据复盘的全链路出海动作。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#titles">查看本周片单</a>
+          <a class="btn btn-ghost" href="#contact">申请商务对接</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="海外红果短剧的竖屏短剧片场拍摄现场，演员在灯位前对戏" loading="eager">
+        <div class="tagline">海外红果短剧 · 片场内景：竖屏构图与快节奏分镜是出海短剧的基础语言</div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="stats" aria-label="平台数据概览">
+        <div class="stat"><b>12+</b><span>覆盖语种市场</span></div>
+        <div class="stat"><b>860</b><span>在投海外短剧集数</span></div>
+        <div class="stat"><b>48h</b><span>字幕与配音交付周期</span></div>
+        <div class="stat"><b>96%</b><span>客户续约合作率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platform -->
+  <section id="platform" aria-labelledby="platformTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Platform</span>
+        <h2 id="platformTitle">海外红果短剧平台定位与能力</h2>
+        <p>做海外短剧不是把成片换个字幕那么简单。海外红果短剧把选题、本地化、投放与变现拆成可执行的环节，让每一部作品在目标市场拥有清晰的观众画像。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">译</div>
+          <h3>多语种本地化制作</h3>
+          <p>由母语译者与配音导演共同完成台词改写与情绪校准，避免直译造成的文化隔阂。字幕时间轴按竖屏阅读速度重新压缩，保证海外红果短剧在手机端的观看舒适度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">分</div>
+          <h3>多平台分发协同</h3>
+          <p>同一条内容按平台规范生成不同版本：竖屏主版、横屏切片版与预告短版，分别投放至短视频、应用内推荐与社交信息流，形成持续曝光。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">数</div>
+          <h3>数据复盘与迭代</h3>
+          <p>针对完播率、跳集率、付费卡点等指标逐集分析，为下一季剧本与投放素材提供依据。海外红果短剧的复盘报告会在上线两周内交付片方。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Titles with filter -->
+  <section id="titles" aria-labelledby="titlesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Titles</span>
+        <h2 id="titlesTitle">本周海外红果短剧精选片单</h2>
+        <p>按品类筛选或直接搜索剧名，查看每部海外红果短剧的题材标签、目标市场与观众反馈。列表会随你的筛选即时更新。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市情感</button>
+        <button class="chip" data-filter="逆袭" aria-pressed="false">逆袭爽剧</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑惊险</button>
+        <button class="chip" data-filter="古装" aria-pressed="false">古装奇幻</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索片单</label>
+          <input id="searchInput" type="search" placeholder="搜索剧名或市场，如：北美" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="drama-grid" id="dramaGrid">
+
+        <article class="drama" data-cat="都市" data-title="唐人街的合约婚姻" data-market="北美市场">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="海外红果短剧《唐人街的合约婚姻》都市情感题材剧照，夜晚城市街景">
+          <div class="drama-body">
+            <h3>唐人街的合约婚姻</h3>
+            <p>一对为签证而演出的假夫妻，在洛杉矶的华人街区里逐渐露出真心。全剧 68 集，每集 90 秒，英语主版本已上线北美市场。</p>
+            <div class="drama-meta">
+              <span class="cat">都市情感</span>
+              <span>北美 · 英语</span>
+            </div>
+            <div class="drama-meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞该剧">👍 <span class="like-num">1284</span></button>
+              <button class="save-btn" data-saved="false" aria-label="收藏该剧">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="逆袭" data-title="被低估的继承者" data-market="东南亚市场">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="海外红果短剧《被低估的继承者》逆袭题材剧照，办公室内的戏剧化对峙场面">
+          <div class="drama-body">
+            <h3>被低估的继承者</h3>
+            <p>被家族除名的年轻人以扫地工身份回到集团，用三场谈判改写所有人的判断。该剧在东南亚市场的完播率稳定在 41%。</p>
+            <div class="drama-meta">
+              <span class="cat">逆袭爽剧</span>
+              <span>东南亚 · 泰语/英语</span>
+            </div>
+            <div class="drama-meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞该剧">👍 <span class="like-num">972</span></button>
+              <button class="save-btn" data-saved="false" aria-label="收藏该剧">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="悬疑" data-title="第七通电话" data-market="拉美市场">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="海外红果短剧《第七通电话》悬疑题材剧照，暗色调室内与电话听筒特写">
+          <div class="drama-body">
+            <h3>第七通电话</h3>
+            <p>深夜来电指出她三天后的一场意外，每一次接听都让线索更指向身边人。西语配音版在拉美地区上线首周进入短剧热榜前二十。</p>
+            <div class="drama-meta">
+              <span class="cat">悬疑惊险</span>
+              <span>拉美 · 西班牙语</span>
+            </div>
+            <div class="drama-meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞该剧">👍 <span class="like-num">2041</span></button>
+              <button class="save-btn" data-saved="false" aria-label="收藏该剧">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="古装" data-title="青瓷记·异乡人" data-market="中东市场">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="海外红果短剧《青瓷记·异乡人》古装奇幻题材剧照，古建筑与器物细节">
+          <div class="drama-body">
+            <h3>青瓷记·异乡人</h3>
+            <p>一只穿越百年的瓷瓶把现代修复师送到古代窑场，她要在火灾之前找出配方失窃的真相。阿拉伯语版本按当地观影习惯重排了前六集顺序。</p>
+            <div class="drama-meta">
+              <span class="cat">古装奇幻</span>
+              <span>中东 · 阿拉伯语</span>
+            </div>
+            <div class="drama-meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞该剧">👍 <span class="like-num">658</span></button>
+              <button class="save-btn" data-saved="false" aria-label="收藏该剧">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="都市" data-title="便利店里的三十天" data-market="欧洲市场">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="海外红果短剧《便利店里的三十天》都市题材剧照，夜间店铺灯光与人物剪影">
+          <div class="drama-body">
+            <h3>便利店里的三十天</h3>
+            <p>一个夜班店员与五位熟客约定：三十天后各自做出一个改变。轻喜剧节奏，适合欧洲市场的中老年观众，英法双语同步上线。</p>
+            <div class="drama-meta">
+              <span class="cat">都市情感</span>
+              <span>欧洲 · 英语/法语</span>
+            </div>
+            <div class="drama-meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞该剧">👍 <span class="like-num">1146</span></button>
+              <button class="save-btn" data-saved="false" aria-label="收藏该剧">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="逆袭" data-title="直播间的第二次机会" data-market="北美市场">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="海外红果短剧《直播间的第二次机会》剧照，主播在环形补光灯前直播的构图">
+          <div class="drama-body">
+            <h3>直播间的第二次机会</h3>
+            <p>被解约的主播靠一场助农直播重新站起来。剧本围绕真实电商节点写作，海外红果短剧为其配置了竖屏直播分屏版与切片素材包。</p>
+            <div class="drama-meta">
+              <span class="cat">逆袭爽剧</span>
+              <span>北美 · 英语</span>
+            </div>
+            <div class="drama-meta">
+              <button class="like-btn" data-liked="false" aria-label="点赞该剧">👍 <span class="like-num">1533</span></button>
+              <button class="save-btn" data-saved="false" aria-label="收藏该剧">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到符合条件的海外红果短剧，换个关键词或品类再试试。</p>
+    </div>
+  </section>
+
+  <!-- Global process -->
+  <section id="global" aria-labelledby="globalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2 id="globalTitle">海外红果短剧出海四步流程</h2>
+        <p>从拿到素材到完成多市场分发，海外红果短剧用标准化流程缩短上线周期，把不确定性留给内容创意本身。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>素材评估</h3>
+          <p>逐集拆解剧情钩子与付费卡点，判断该剧适合英语、西语还是阿语市场，并给出前六集的改编建议。</p>
+        </article>
+        <article class="step">
+          <h3>本地化制作</h3>
+          <p>母语译者改写台词，配音与音效同步制作，字幕按竖屏节奏重排，48 小时内交付可上线版本。</p>
+        </article>
+        <article class="step">
+          <h3>多市场分发</h3>
+          <p>按平台规范生成不同比例物料，铺设应用内推荐、信息流与社交分发三类入口，形成梯次曝光。</p>
+        </article>
+        <article class="step">
+          <h3>复盘与续投</h3>
+          <p>输出完播、跳集与付费转化报告，标出可优化剧集，决定是否做季播续作或调整投放素材。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">与海外红果短剧一起把下一部作品送出海</h2>
+          <p>无论你手上有完整成片、待改编剧本，还是一支愿意尝试竖屏叙事的团队，我们都欢迎从一次 30 分钟的片单评估开始。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn" id="toFaqBtn">先看常见问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于海外红果短剧的常见问题</h2>
+        <p>以下是片方与品牌方最常问到的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海外红果短剧适合哪些类型的项目？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>都市情感、逆袭爽剧、悬疑惊险与古装奇幻是当前表现最稳定的四类。只要剧情钩子密度足够、单集节奏清晰，即便是中小体量项目，也能通过本地化改写适配目标市场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本地化只做字幕可以吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>字幕是最低成本的方案，但在西班牙语与阿拉伯语市场，观众更习惯配音版本。海外红果短剧通常会建议重要剧目同时配置配音，并针对前六集做重点情绪校准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">上线后多久能看到数据反馈？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>上线首周即可获得曝光与点击数据，两周内完成第一次完整复盘，包含完播率、跳集分布与付费卡点表现，并据此提出投放素材调整建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何开始合作？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>准备好成片或剧本简介后，通过本页商务入口提交即可。我们会安排一次片单评估沟通，明确目标市场、语种组合与上线时间表，再确认合作方式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2 id="contactTitle">商务合作与内容投稿</h2>
+        <p>海外红果短剧长期开放两种入口：片方授权合作与原创剧本投稿。提交后我们会在两个工作日内回复初筛结果。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">合</div>
+          <h3>片方授权合作</h3>
+          <p>已有成片可交付，希望快速进入海外市场。我们提供语种组合建议、上线节奏安排与分发渠道清单，并支持按市场分批上线。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">投</div>
+          <h3>原创剧本投稿</h3>
+          <p>以竖屏叙事为默认格式，欢迎 30 至 80 集的系列选题。请附前三集大纲与人物关系，我们会按品类适配度给出反馈。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">联</div>
+          <h3>品牌内容共建</h3>
+          <p>希望以剧情植入方式触达海外观众的品牌方，可参与定制剧集开发，海外红果短剧负责脚本适配、拍摄执行与多市场投放。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>海外红果短剧</h4>
+        <p style="margin:0;line-height:1.75">面向海外观众的短剧内容与本地化运营体系，提供多语种制作、分发协同与数据复盘服务，助力好故事走向更多市场。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#platform">平台定位</a></li>
+          <li><a href="#titles">片单精选</a></li>
+          <li><a href="#global">出海流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>重点市场</h4>
+        <ul>
+          <li><a href="#titles">北美英语市场</a></li>
+          <li><a href="#titles">东南亚泰语市场</a></li>
+          <li><a href="#titles">拉美西语市场</a></li>
+          <li><a href="#titles">中东阿语市场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作入口</h4>
+        <ul>
+          <li><a href="#contact">片方授权合作</a></li>
+          <li><a href="#contact">原创剧本投稿</a></li>
+          <li><a href="#contact">品牌内容共建</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海外红果短剧 · 海外短剧内容与本地化运营平台</span>
+      <span>更新时间：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 片单筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#dramaGrid .drama');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.getAttribute('data-market')).toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var numEl = btn.querySelector('.like-num');
+      var num = parseInt(numEl.textContent, 10);
+      if(liked){
+        numEl.textContent = num - 1;
+        btn.setAttribute('data-liked','false');
+      }else{
+        numEl.textContent = num + 1;
+        btn.setAttribute('data-liked','true');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('data-saved') === 'true';
+      if(saved){
+        btn.setAttribute('data-saved','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('data-saved','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏片单');
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 跳到 FAQ
+  document.getElementById('toFaqBtn').addEventListener('click', function(){
+    document.getElementById('faq').scrollIntoView({behavior:'smooth'});
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
